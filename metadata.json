@@ -1,0 +1,8 @@
+{
+  "name": "FIXORA — Sistem Pelaporan dan Fasilitas Sekolah",
+  "description": "Platform digital untuk pelaporan masalah, pengaduan, aspirasi, dan pengelolaan perbaikan fasilitas di lingkungan sekolah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
